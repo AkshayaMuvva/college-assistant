@@ -1,0 +1,937 @@
+,Exam Name,Category
+0,CLAT - Common Law Admission Test,Law
+1,LSAT-India - Law School Admission Test for India,Law
+2,MHCET Law - Maharashtra Common Entrance Test Law,Law
+3,AP LAWCET - Andhra Pradesh Law Common Entrance Test,Law
+4,TS LAWCET - Telangana State Law Common Entrance Test,Law
+5,ULSAT - University of Petroleum and Energy Studies Law Studies Aptitude Test,Law
+6,AIBE - All India Bar Examination,Law
+7,AIL LET - Army Institute of Law Entrance Test,Law
+8,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Law
+9,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Law
+10,SRMHCAT - SRM Haryana Common Aptitude Test,Law
+11,NMIMS-LAT - NMIMS Law Aptitude Test,Law
+12,CLAT PG - Common Law Admission Test for LLM,Law
+13,LAT - Allahabad University LLB Admission Test,Law
+14,AILET PG - All India Law Entrance Test for LLM,Law
+15,ILSAT - ICFAI Law School Admission Test,Law
+16,PU BA LLB Entrance - Panjab University BA LLB Entrance Test,Law
+17,Banasthali Vidyapith Aptitude Test,Law
+18,AJEE - AISECT Joint Entrance Exam,Law
+19,RMLAU Entrance Exam - Rammanohar Lohia Avadh University Entrance Exam,Law
+20,CLAT - Common Law Admission Test,Law
+21,LSAT-India - Law School Admission Test for India,Law
+22,MHCET Law - Maharashtra Common Entrance Test Law,Law
+23,AP LAWCET - Andhra Pradesh Law Common Entrance Test,Law
+24,TS LAWCET - Telangana State Law Common Entrance Test,Law
+25,ULSAT - University of Petroleum and Energy Studies Law Studies Aptitude Test,Law
+26,AIBE - All India Bar Examination,Law
+27,AIL LET - Army Institute of Law Entrance Test,Law
+28,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Law
+29,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Law
+30,SRMHCAT - SRM Haryana Common Aptitude Test,Law
+31,NMIMS-LAT - NMIMS Law Aptitude Test,Law
+32,CLAT PG - Common Law Admission Test for LLM,Law
+33,LAT - Allahabad University LLB Admission Test,Law
+34,AILET PG - All India Law Entrance Test for LLM,Law
+35,ILSAT - ICFAI Law School Admission Test,Law
+36,PU BA LLB Entrance - Panjab University BA LLB Entrance Test,Law
+37,Banasthali Vidyapith Aptitude Test,Law
+38,AJEE - AISECT Joint Entrance Exam,Law
+39,RMLAU Entrance Exam - Rammanohar Lohia Avadh University Entrance Exam,Law
+40,CLAT - Common Law Admission Test,Law
+41,LSAT-India - Law School Admission Test for India,Law
+42,MHCET Law - Maharashtra Common Entrance Test Law,Law
+43,AP LAWCET - Andhra Pradesh Law Common Entrance Test,Law
+44,TS LAWCET - Telangana State Law Common Entrance Test,Law
+45,ULSAT - University of Petroleum and Energy Studies Law Studies Aptitude Test,Law
+46,AIBE - All India Bar Examination,Law
+47,AIL LET - Army Institute of Law Entrance Test,Law
+48,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Law
+49,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Law
+50,SRMHCAT - SRM Haryana Common Aptitude Test,Law
+51,NMIMS-LAT - NMIMS Law Aptitude Test,Law
+52,CLAT PG - Common Law Admission Test for LLM,Law
+53,LAT - Allahabad University LLB Admission Test,Law
+54,AILET PG - All India Law Entrance Test for LLM,Law
+55,ILSAT - ICFAI Law School Admission Test,Law
+56,PU BA LLB Entrance - Panjab University BA LLB Entrance Test,Law
+57,Banasthali Vidyapith Aptitude Test,Law
+58,AJEE - AISECT Joint Entrance Exam,Law
+59,RMLAU Entrance Exam - Rammanohar Lohia Avadh University Entrance Exam,Law
+60,CLAT - Common Law Admission Test,Law
+61,LSAT-India - Law School Admission Test for India,Law
+62,MHCET Law - Maharashtra Common Entrance Test Law,Law
+63,AP LAWCET - Andhra Pradesh Law Common Entrance Test,Law
+64,TS LAWCET - Telangana State Law Common Entrance Test,Law
+65,ULSAT - University of Petroleum and Energy Studies Law Studies Aptitude Test,Law
+66,AIBE - All India Bar Examination,Law
+67,AIL LET - Army Institute of Law Entrance Test,Law
+68,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Law
+69,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Law
+70,SRMHCAT - SRM Haryana Common Aptitude Test,Law
+71,NMIMS-LAT - NMIMS Law Aptitude Test,Law
+72,CLAT PG - Common Law Admission Test for LLM,Law
+73,LAT - Allahabad University LLB Admission Test,Law
+74,AILET PG - All India Law Entrance Test for LLM,Law
+75,ILSAT - ICFAI Law School Admission Test,Law
+76,PU BA LLB Entrance - Panjab University BA LLB Entrance Test,Law
+77,Banasthali Vidyapith Aptitude Test,Law
+78,AJEE - AISECT Joint Entrance Exam,Law
+79,RMLAU Entrance Exam - Rammanohar Lohia Avadh University Entrance Exam,Law
+80,CLAT - Common Law Admission Test,Law
+81,LSAT-India - Law School Admission Test for India,Law
+82,MHCET Law - Maharashtra Common Entrance Test Law,Law
+83,AP LAWCET - Andhra Pradesh Law Common Entrance Test,Law
+84,TS LAWCET - Telangana State Law Common Entrance Test,Law
+85,ULSAT - University of Petroleum and Energy Studies Law Studies Aptitude Test,Law
+86,AIBE - All India Bar Examination,Law
+87,AIL LET - Army Institute of Law Entrance Test,Law
+88,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Law
+89,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Law
+90,SRMHCAT - SRM Haryana Common Aptitude Test,Law
+91,NMIMS-LAT - NMIMS Law Aptitude Test,Law
+92,CLAT PG - Common Law Admission Test for LLM,Law
+93,LAT - Allahabad University LLB Admission Test,Law
+94,AILET PG - All India Law Entrance Test for LLM,Law
+95,ILSAT - ICFAI Law School Admission Test,Law
+96,PU BA LLB Entrance - Panjab University BA LLB Entrance Test,Law
+97,Banasthali Vidyapith Aptitude Test,Law
+98,AJEE - AISECT Joint Entrance Exam,Law
+99,RMLAU Entrance Exam - Rammanohar Lohia Avadh University Entrance Exam,Law
+0,NEET,Medical and Allied Sciences
+1,NEET PG,Medical and Allied Sciences
+2,NEET MDS,Medical and Allied Sciences
+3,FMGE,Medical and Allied Sciences
+4,INI CET,Medical and Allied Sciences
+5,AIIMS Nursing,Medical and Allied Sciences
+6,NEET SS,Medical and Allied Sciences
+7,AIAPGET,Medical and Allied Sciences
+0,MAH MCA CET - Maharashtra MCA Common Entrance Test,Computer Application and IT
+1,Assam JMEE - Assam Joint MCA Entrance Examination,Computer Application and IT
+2,NIMCET - National Institute of Technology Master of Computer Applications Common Entrance Test,Computer Application and IT
+3,HPCET - Himachal Pradesh Common Entrance Test,Computer Application and IT
+4,PESSAT - PES Scholastic Aptitude Test,Computer Application and IT
+5,CUSAT CAT - Cochin University of Science and Technology Common Admission Test,Computer Application and IT
+6,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Computer Application and IT
+7,WB JECA - West Bengal Joint Examination for Masters in Computer Applications,Computer Application and IT
+8,C-CAT - C-DAC's Computerized Common Admission Test,Computer Application and IT
+9,CG Pre MCA - Chhattisgarh Pre MCA,Computer Application and IT
+10,PU CET PG - Panjab University Postgraduate Common Entrance Test,Computer Application and IT
+11,Christ University (CUET) - Christ University Entrance Test,Computer Application and IT
+12,SAAT - Siksha O Anusandhan University Admission Test,Computer Application and IT
+13,UGAT - Under Graduate Aptitude Test,Computer Application and IT
+14,GLAET - GLA University Entrance Test,Computer Application and IT
+15,MAH AAC CET - Maharashtra AAC Common Entrance Test,Computer Application and IT
+16,VITMEE - VIT Masters Entrance Examination,Computer Application and IT
+17,MAH MCA CET - Maharashtra MCA Common Entrance Test,Computer Application and IT
+18,Assam JMEE - Assam Joint MCA Entrance Examination,Computer Application and IT
+19,NIMCET - National Institute of Technology Master of Computer Applications Common Entrance Test,Computer Application and IT
+20,HPCET - Himachal Pradesh Common Entrance Test,Computer Application and IT
+21,PESSAT - PES Scholastic Aptitude Test,Computer Application and IT
+22,CUSAT CAT - Cochin University of Science and Technology Common Admission Test,Computer Application and IT
+23,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Computer Application and IT
+24,WB JECA - West Bengal Joint Examination for Masters in Computer Applications,Computer Application and IT
+25,C-CAT - C-DAC's Computerized Common Admission Test,Computer Application and IT
+26,CG Pre MCA - Chhattisgarh Pre MCA,Computer Application and IT
+27,PU CET PG - Panjab University Postgraduate Common Entrance Test,Computer Application and IT
+28,Christ University (CUET) - Christ University Entrance Test,Computer Application and IT
+29,SAAT - Siksha O Anusandhan University Admission Test,Computer Application and IT
+30,UGAT - Under Graduate Aptitude Test,Computer Application and IT
+31,GLAET - GLA University Entrance Test,Computer Application and IT
+32,MAH AAC CET - Maharashtra AAC Common Entrance Test,Computer Application and IT
+33,VITMEE - VIT Masters Entrance Examination,Computer Application and IT
+34,MAH MCA CET - Maharashtra MCA Common Entrance Test,Computer Application and IT
+35,Assam JMEE - Assam Joint MCA Entrance Examination,Computer Application and IT
+36,NIMCET - National Institute of Technology Master of Computer Applications Common Entrance Test,Computer Application and IT
+37,HPCET - Himachal Pradesh Common Entrance Test,Computer Application and IT
+38,PESSAT - PES Scholastic Aptitude Test,Computer Application and IT
+39,CUSAT CAT - Cochin University of Science and Technology Common Admission Test,Computer Application and IT
+40,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Computer Application and IT
+41,WB JECA - West Bengal Joint Examination for Masters in Computer Applications,Computer Application and IT
+42,C-CAT - C-DAC's Computerized Common Admission Test,Computer Application and IT
+43,CG Pre MCA - Chhattisgarh Pre MCA,Computer Application and IT
+44,PU CET PG - Panjab University Postgraduate Common Entrance Test,Computer Application and IT
+45,Christ University (CUET) - Christ University Entrance Test,Computer Application and IT
+46,SAAT - Siksha O Anusandhan University Admission Test,Computer Application and IT
+47,UGAT - Under Graduate Aptitude Test,Computer Application and IT
+48,GLAET - GLA University Entrance Test,Computer Application and IT
+49,MAH AAC CET - Maharashtra AAC Common Entrance Test,Computer Application and IT
+50,VITMEE - VIT Masters Entrance Examination,Computer Application and IT
+51,MAH MCA CET - Maharashtra MCA Common Entrance Test,Computer Application and IT
+52,Assam JMEE - Assam Joint MCA Entrance Examination,Computer Application and IT
+53,NIMCET - National Institute of Technology Master of Computer Applications Common Entrance Test,Computer Application and IT
+54,HPCET - Himachal Pradesh Common Entrance Test,Computer Application and IT
+55,PESSAT - PES Scholastic Aptitude Test,Computer Application and IT
+56,CUSAT CAT - Cochin University of Science and Technology Common Admission Test,Computer Application and IT
+57,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Computer Application and IT
+58,WB JECA - West Bengal Joint Examination for Masters in Computer Applications,Computer Application and IT
+59,C-CAT - C-DAC's Computerized Common Admission Test,Computer Application and IT
+60,CG Pre MCA - Chhattisgarh Pre MCA,Computer Application and IT
+61,PU CET PG - Panjab University Postgraduate Common Entrance Test,Computer Application and IT
+62,Christ University (CUET) - Christ University Entrance Test,Computer Application and IT
+63,SAAT - Siksha O Anusandhan University Admission Test,Computer Application and IT
+64,UGAT - Under Graduate Aptitude Test,Computer Application and IT
+65,GLAET - GLA University Entrance Test,Computer Application and IT
+66,MAH AAC CET - Maharashtra AAC Common Entrance Test,Computer Application and IT
+67,VITMEE - VIT Masters Entrance Examination,Computer Application and IT
+68,MAH MCA CET - Maharashtra MCA Common Entrance Test,Computer Application and IT
+69,Assam JMEE - Assam Joint MCA Entrance Examination,Computer Application and IT
+70,NIMCET - National Institute of Technology Master of Computer Applications Common Entrance Test,Computer Application and IT
+71,HPCET - Himachal Pradesh Common Entrance Test,Computer Application and IT
+72,PESSAT - PES Scholastic Aptitude Test,Computer Application and IT
+73,CUSAT CAT - Cochin University of Science and Technology Common Admission Test,Computer Application and IT
+74,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Computer Application and IT
+75,WB JECA - West Bengal Joint Examination for Masters in Computer Applications,Computer Application and IT
+76,C-CAT - C-DAC's Computerized Common Admission Test,Computer Application and IT
+77,CG Pre MCA - Chhattisgarh Pre MCA,Computer Application and IT
+78,PU CET PG - Panjab University Postgraduate Common Entrance Test,Computer Application and IT
+79,Christ University (CUET) - Christ University Entrance Test,Computer Application and IT
+80,SAAT - Siksha O Anusandhan University Admission Test,Computer Application and IT
+81,UGAT - Under Graduate Aptitude Test,Computer Application and IT
+82,GLAET - GLA University Entrance Test,Computer Application and IT
+83,MAH AAC CET - Maharashtra AAC Common Entrance Test,Computer Application and IT
+84,VITMEE - VIT Masters Entrance Examination,Computer Application and IT
+0,RUHS Pharmacy Admission Test,Pharmacy
+1,Government Pharmacy Colleges in Maharashtra,Pharmacy
+2,Sample Papers,Pharmacy
+3,GPAT Question Papers,Pharmacy
+4,KAHER-AIET - KLE Academy of Higher Education and Research All India Entrance Test,Pharmacy
+5,UPESPAT - University of Petroleum & Energy Studies Pharma Aptitude Test,Pharmacy
+6,CG PPHT - Chhattisgarh Pre Pharmacy Test,Pharmacy
+7,NIPER JEE - National Institute of Pharmaceutical Education and Research Joint Entrance Exam,Pharmacy
+8,GPAT - Graduate Pharmacy Aptitude Test,Pharmacy
+9,HPCET - Himachal Pradesh Common Entrance Test,Pharmacy
+10,Banasthali Vidyapith Aptitude Test,Pharmacy
+11,JELET - West Bengal Joint Entrance for Lateral Entry,Pharmacy
+12,PU CET - Panjab University Undergraduate Common Entrance Test,Pharmacy
+13,SAAT - Siksha O Anusandhan University Admission Test,Pharmacy
+14,MAH AAC CET - Maharashtra AAC Common Entrance Test,Pharmacy
+15,MET - Manipal Entrance Test,Pharmacy
+16,BCECE LE - Bihar Combined Entrance Competitive Examination Lateral Entry,Pharmacy
+17,GITAM GAT - GITAM Admission Test,Pharmacy
+18,IUET - Integral University Entrance Test,Pharmacy
+19,Pharmacy Colleges in Pune,Pharmacy
+20,GPAT 2024 Admit Card,Pharmacy
+21,GATE Exam,Pharmacy
+22,Top Engineering Colleges in India,Pharmacy
+23,JEE Main Rank Predictor,Pharmacy
+24,JEE Main Cutoff,Pharmacy
+25,CMAT Exam,Pharmacy
+26,MBA College Admissions,Pharmacy
+27,SNAP College Predictor,Pharmacy
+28,AP ICET Counselling 2024,Pharmacy
+29,NEET PG,Pharmacy
+30,Top Medical Colleges in India accepting NEET Score,Pharmacy
+31,NEET PG College Predictor,Pharmacy
+32,NEET Asnwer Key 2024,Pharmacy
+33,AILET 2024,Pharmacy
+34,Top Law Colleges in India,Pharmacy
+35,MHCET Law ( 5 Year L.L.B) College Predictor,Pharmacy
+36,QnA - Get answers to your doubts,Pharmacy
+37,UCEED Exam,Pharmacy
+38,UCEED College Predictor,Pharmacy
+39,Top NIFT Colleges in India,Pharmacy
+40,NIFT Fees Structure,Pharmacy
+41,JMI Mass Communication Entrance Exam 2024,Pharmacy
+42,Media & Journalism colleges in Delhi,Pharmacy
+43,Free Sample Papers,Pharmacy
+44,CA Foundation,Pharmacy
+45,Difference between CA and CMA,Pharmacy
+46,Master of Commerce (M.Com),Pharmacy
+47,Top Government Commerce Colleges in India,Pharmacy
+48,AIMA UGAT,Pharmacy
+49,IT Colleges in Tamil Nadu,Pharmacy
+50,Free Ebooks,Pharmacy
+51,BCA,Pharmacy
+52,Mah BHMCT CET,Pharmacy
+53,Top Hotel Management Colleges in Hyderabad,Pharmacy
+54,Top Diploma Colleges in Maharashtra,Pharmacy
+55,UPSC IAS 2024,Pharmacy
+56,Free Competition E-books,Pharmacy
+57,UPSC IAS Application Form 2024,Pharmacy
+58,SSC CHSL 2024,Pharmacy
+59,CBSE Class 12th,Pharmacy
+60,Top Schools in Delhi,Pharmacy
+61,NCERT Solutions,Pharmacy
+62,LSAT,Pharmacy
+63,Top University in Canada,Pharmacy
+64,Study in UK,Pharmacy
+65,Student Visa UK,Pharmacy
+66,CUET PG 2024,Pharmacy
+67,Top Universities in India 2024,Pharmacy
+68,IGNOU Date Sheet 2024,Pharmacy
+69,CUET College Predictor 2024,Pharmacy
+70,Knockout JEE Main 2024,Pharmacy
+71,Knockout NEET 2024,Pharmacy
+72,NEET One Month Course,Pharmacy
+73,IIT JEE Foundation Course,Pharmacy
+74,Engineering and Architecture Certification Courses,Pharmacy
+75,Cyber Security Certification Courses,Pharmacy
+76,PG Degree Courses,Pharmacy
+77,Udemy Courses,Pharmacy
+78,RUHS Pharmacy Admission Test,Pharmacy
+79,Government Pharmacy Colleges in Maharashtra,Pharmacy
+80,Sample Papers,Pharmacy
+81,GPAT Question Papers,Pharmacy
+82,KAHER-AIET - KLE Academy of Higher Education and Research All India Entrance Test,Pharmacy
+83,UPESPAT - University of Petroleum & Energy Studies Pharma Aptitude Test,Pharmacy
+84,CG PPHT - Chhattisgarh Pre Pharmacy Test,Pharmacy
+85,NIPER JEE - National Institute of Pharmaceutical Education and Research Joint Entrance Exam,Pharmacy
+86,GPAT - Graduate Pharmacy Aptitude Test,Pharmacy
+87,HPCET - Himachal Pradesh Common Entrance Test,Pharmacy
+88,Banasthali Vidyapith Aptitude Test,Pharmacy
+89,JELET - West Bengal Joint Entrance for Lateral Entry,Pharmacy
+90,PU CET - Panjab University Undergraduate Common Entrance Test,Pharmacy
+91,SAAT - Siksha O Anusandhan University Admission Test,Pharmacy
+92,MAH AAC CET - Maharashtra AAC Common Entrance Test,Pharmacy
+93,MET - Manipal Entrance Test,Pharmacy
+94,BCECE LE - Bihar Combined Entrance Competitive Examination Lateral Entry,Pharmacy
+95,GITAM GAT - GITAM Admission Test,Pharmacy
+96,IUET - Integral University Entrance Test,Pharmacy
+97,Pharmacy Colleges in Pune,Pharmacy
+98,GPAT 2024 Admit Card,Pharmacy
+99,GATE Exam,Pharmacy
+100,Top Engineering Colleges in India,Pharmacy
+101,JEE Main Rank Predictor,Pharmacy
+102,JEE Main Cutoff,Pharmacy
+103,CMAT Exam,Pharmacy
+104,MBA College Admissions,Pharmacy
+105,SNAP College Predictor,Pharmacy
+106,AP ICET Counselling 2024,Pharmacy
+107,NEET PG,Pharmacy
+108,Top Medical Colleges in India accepting NEET Score,Pharmacy
+109,NEET PG College Predictor,Pharmacy
+110,NEET Asnwer Key 2024,Pharmacy
+111,AILET 2024,Pharmacy
+112,Top Law Colleges in India,Pharmacy
+113,MHCET Law ( 5 Year L.L.B) College Predictor,Pharmacy
+114,QnA - Get answers to your doubts,Pharmacy
+115,UCEED Exam,Pharmacy
+116,UCEED College Predictor,Pharmacy
+117,Top NIFT Colleges in India,Pharmacy
+118,NIFT Fees Structure,Pharmacy
+119,JMI Mass Communication Entrance Exam 2024,Pharmacy
+120,Media & Journalism colleges in Delhi,Pharmacy
+121,Free Sample Papers,Pharmacy
+122,CA Foundation,Pharmacy
+123,Difference between CA and CMA,Pharmacy
+124,Master of Commerce (M.Com),Pharmacy
+125,Top Government Commerce Colleges in India,Pharmacy
+126,AIMA UGAT,Pharmacy
+127,IT Colleges in Tamil Nadu,Pharmacy
+128,Free Ebooks,Pharmacy
+129,BCA,Pharmacy
+130,Mah BHMCT CET,Pharmacy
+131,Top Hotel Management Colleges in Hyderabad,Pharmacy
+132,Top Diploma Colleges in Maharashtra,Pharmacy
+133,UPSC IAS 2024,Pharmacy
+134,Free Competition E-books,Pharmacy
+135,UPSC IAS Application Form 2024,Pharmacy
+136,SSC CHSL 2024,Pharmacy
+137,CBSE Class 12th,Pharmacy
+138,Top Schools in Delhi,Pharmacy
+139,NCERT Solutions,Pharmacy
+140,LSAT,Pharmacy
+141,Top University in Canada,Pharmacy
+142,Study in UK,Pharmacy
+143,Student Visa UK,Pharmacy
+144,CUET PG 2024,Pharmacy
+145,Top Universities in India 2024,Pharmacy
+146,IGNOU Date Sheet 2024,Pharmacy
+147,CUET College Predictor 2024,Pharmacy
+148,Knockout JEE Main 2024,Pharmacy
+149,Knockout NEET 2024,Pharmacy
+150,NEET One Month Course,Pharmacy
+151,IIT JEE Foundation Course,Pharmacy
+152,Engineering and Architecture Certification Courses,Pharmacy
+153,Cyber Security Certification Courses,Pharmacy
+154,PG Degree Courses,Pharmacy
+155,Udemy Courses,Pharmacy
+156,RUHS Pharmacy Admission Test,Pharmacy
+157,Government Pharmacy Colleges in Maharashtra,Pharmacy
+158,Sample Papers,Pharmacy
+159,GPAT Question Papers,Pharmacy
+160,KAHER-AIET - KLE Academy of Higher Education and Research All India Entrance Test,Pharmacy
+161,UPESPAT - University of Petroleum & Energy Studies Pharma Aptitude Test,Pharmacy
+162,CG PPHT - Chhattisgarh Pre Pharmacy Test,Pharmacy
+163,NIPER JEE - National Institute of Pharmaceutical Education and Research Joint Entrance Exam,Pharmacy
+164,GPAT - Graduate Pharmacy Aptitude Test,Pharmacy
+165,HPCET - Himachal Pradesh Common Entrance Test,Pharmacy
+166,Banasthali Vidyapith Aptitude Test,Pharmacy
+167,JELET - West Bengal Joint Entrance for Lateral Entry,Pharmacy
+168,PU CET - Panjab University Undergraduate Common Entrance Test,Pharmacy
+169,SAAT - Siksha O Anusandhan University Admission Test,Pharmacy
+170,MAH AAC CET - Maharashtra AAC Common Entrance Test,Pharmacy
+171,MET - Manipal Entrance Test,Pharmacy
+172,BCECE LE - Bihar Combined Entrance Competitive Examination Lateral Entry,Pharmacy
+173,GITAM GAT - GITAM Admission Test,Pharmacy
+174,IUET - Integral University Entrance Test,Pharmacy
+175,Pharmacy Colleges in Pune,Pharmacy
+176,GPAT 2024 Admit Card,Pharmacy
+177,GATE Exam,Pharmacy
+178,Top Engineering Colleges in India,Pharmacy
+179,JEE Main Rank Predictor,Pharmacy
+180,JEE Main Cutoff,Pharmacy
+181,CMAT Exam,Pharmacy
+182,MBA College Admissions,Pharmacy
+183,SNAP College Predictor,Pharmacy
+184,AP ICET Counselling 2024,Pharmacy
+185,NEET PG,Pharmacy
+186,Top Medical Colleges in India accepting NEET Score,Pharmacy
+187,NEET PG College Predictor,Pharmacy
+188,NEET Asnwer Key 2024,Pharmacy
+189,AILET 2024,Pharmacy
+190,Top Law Colleges in India,Pharmacy
+191,MHCET Law ( 5 Year L.L.B) College Predictor,Pharmacy
+192,QnA - Get answers to your doubts,Pharmacy
+193,UCEED Exam,Pharmacy
+194,UCEED College Predictor,Pharmacy
+195,Top NIFT Colleges in India,Pharmacy
+196,NIFT Fees Structure,Pharmacy
+197,JMI Mass Communication Entrance Exam 2024,Pharmacy
+198,Media & Journalism colleges in Delhi,Pharmacy
+199,Free Sample Papers,Pharmacy
+200,CA Foundation,Pharmacy
+201,Difference between CA and CMA,Pharmacy
+202,Master of Commerce (M.Com),Pharmacy
+203,Top Government Commerce Colleges in India,Pharmacy
+204,AIMA UGAT,Pharmacy
+205,IT Colleges in Tamil Nadu,Pharmacy
+206,Free Ebooks,Pharmacy
+207,BCA,Pharmacy
+208,Mah BHMCT CET,Pharmacy
+209,Top Hotel Management Colleges in Hyderabad,Pharmacy
+210,Top Diploma Colleges in Maharashtra,Pharmacy
+211,UPSC IAS 2024,Pharmacy
+212,Free Competition E-books,Pharmacy
+213,UPSC IAS Application Form 2024,Pharmacy
+214,SSC CHSL 2024,Pharmacy
+215,CBSE Class 12th,Pharmacy
+216,Top Schools in Delhi,Pharmacy
+217,NCERT Solutions,Pharmacy
+218,LSAT,Pharmacy
+219,Top University in Canada,Pharmacy
+220,Study in UK,Pharmacy
+221,Student Visa UK,Pharmacy
+222,CUET PG 2024,Pharmacy
+223,Top Universities in India 2024,Pharmacy
+224,IGNOU Date Sheet 2024,Pharmacy
+225,CUET College Predictor 2024,Pharmacy
+226,Knockout JEE Main 2024,Pharmacy
+227,Knockout NEET 2024,Pharmacy
+228,NEET One Month Course,Pharmacy
+229,IIT JEE Foundation Course,Pharmacy
+230,Engineering and Architecture Certification Courses,Pharmacy
+231,Cyber Security Certification Courses,Pharmacy
+232,PG Degree Courses,Pharmacy
+233,Udemy Courses,Pharmacy
+234,RUHS Pharmacy Admission Test,Pharmacy
+235,Government Pharmacy Colleges in Maharashtra,Pharmacy
+236,Sample Papers,Pharmacy
+237,GPAT Question Papers,Pharmacy
+238,KAHER-AIET - KLE Academy of Higher Education and Research All India Entrance Test,Pharmacy
+239,UPESPAT - University of Petroleum & Energy Studies Pharma Aptitude Test,Pharmacy
+240,CG PPHT - Chhattisgarh Pre Pharmacy Test,Pharmacy
+241,NIPER JEE - National Institute of Pharmaceutical Education and Research Joint Entrance Exam,Pharmacy
+242,GPAT - Graduate Pharmacy Aptitude Test,Pharmacy
+243,HPCET - Himachal Pradesh Common Entrance Test,Pharmacy
+244,Banasthali Vidyapith Aptitude Test,Pharmacy
+245,JELET - West Bengal Joint Entrance for Lateral Entry,Pharmacy
+246,PU CET - Panjab University Undergraduate Common Entrance Test,Pharmacy
+247,SAAT - Siksha O Anusandhan University Admission Test,Pharmacy
+248,MAH AAC CET - Maharashtra AAC Common Entrance Test,Pharmacy
+249,MET - Manipal Entrance Test,Pharmacy
+250,BCECE LE - Bihar Combined Entrance Competitive Examination Lateral Entry,Pharmacy
+251,GITAM GAT - GITAM Admission Test,Pharmacy
+252,IUET - Integral University Entrance Test,Pharmacy
+253,Pharmacy Colleges in Pune,Pharmacy
+254,GPAT 2024 Admit Card,Pharmacy
+255,GATE Exam,Pharmacy
+256,Top Engineering Colleges in India,Pharmacy
+257,JEE Main Rank Predictor,Pharmacy
+258,JEE Main Cutoff,Pharmacy
+259,CMAT Exam,Pharmacy
+260,MBA College Admissions,Pharmacy
+261,SNAP College Predictor,Pharmacy
+262,AP ICET Counselling 2024,Pharmacy
+263,NEET PG,Pharmacy
+264,Top Medical Colleges in India accepting NEET Score,Pharmacy
+265,NEET PG College Predictor,Pharmacy
+266,NEET Asnwer Key 2024,Pharmacy
+267,AILET 2024,Pharmacy
+268,Top Law Colleges in India,Pharmacy
+269,MHCET Law ( 5 Year L.L.B) College Predictor,Pharmacy
+270,QnA - Get answers to your doubts,Pharmacy
+271,UCEED Exam,Pharmacy
+272,UCEED College Predictor,Pharmacy
+273,Top NIFT Colleges in India,Pharmacy
+274,NIFT Fees Structure,Pharmacy
+275,JMI Mass Communication Entrance Exam 2024,Pharmacy
+276,Media & Journalism colleges in Delhi,Pharmacy
+277,Free Sample Papers,Pharmacy
+278,CA Foundation,Pharmacy
+279,Difference between CA and CMA,Pharmacy
+280,Master of Commerce (M.Com),Pharmacy
+281,Top Government Commerce Colleges in India,Pharmacy
+282,AIMA UGAT,Pharmacy
+283,IT Colleges in Tamil Nadu,Pharmacy
+284,Free Ebooks,Pharmacy
+285,BCA,Pharmacy
+286,Mah BHMCT CET,Pharmacy
+287,Top Hotel Management Colleges in Hyderabad,Pharmacy
+288,Top Diploma Colleges in Maharashtra,Pharmacy
+289,UPSC IAS 2024,Pharmacy
+290,Free Competition E-books,Pharmacy
+291,UPSC IAS Application Form 2024,Pharmacy
+292,SSC CHSL 2024,Pharmacy
+293,CBSE Class 12th,Pharmacy
+294,Top Schools in Delhi,Pharmacy
+295,NCERT Solutions,Pharmacy
+296,LSAT,Pharmacy
+297,Top University in Canada,Pharmacy
+298,Study in UK,Pharmacy
+299,Student Visa UK,Pharmacy
+300,CUET PG 2024,Pharmacy
+301,Top Universities in India 2024,Pharmacy
+302,IGNOU Date Sheet 2024,Pharmacy
+303,CUET College Predictor 2024,Pharmacy
+304,Knockout JEE Main 2024,Pharmacy
+305,Knockout NEET 2024,Pharmacy
+306,NEET One Month Course,Pharmacy
+307,IIT JEE Foundation Course,Pharmacy
+308,Engineering and Architecture Certification Courses,Pharmacy
+309,Cyber Security Certification Courses,Pharmacy
+310,PG Degree Courses,Pharmacy
+311,Udemy Courses,Pharmacy
+312,RUHS Pharmacy Admission Test,Pharmacy
+313,Government Pharmacy Colleges in Maharashtra,Pharmacy
+314,Sample Papers,Pharmacy
+315,GPAT Question Papers,Pharmacy
+316,KAHER-AIET - KLE Academy of Higher Education and Research All India Entrance Test,Pharmacy
+317,UPESPAT - University of Petroleum & Energy Studies Pharma Aptitude Test,Pharmacy
+318,CG PPHT - Chhattisgarh Pre Pharmacy Test,Pharmacy
+319,NIPER JEE - National Institute of Pharmaceutical Education and Research Joint Entrance Exam,Pharmacy
+320,GPAT - Graduate Pharmacy Aptitude Test,Pharmacy
+321,HPCET - Himachal Pradesh Common Entrance Test,Pharmacy
+322,Banasthali Vidyapith Aptitude Test,Pharmacy
+323,JELET - West Bengal Joint Entrance for Lateral Entry,Pharmacy
+324,PU CET - Panjab University Undergraduate Common Entrance Test,Pharmacy
+325,SAAT - Siksha O Anusandhan University Admission Test,Pharmacy
+326,MAH AAC CET - Maharashtra AAC Common Entrance Test,Pharmacy
+327,MET - Manipal Entrance Test,Pharmacy
+328,BCECE LE - Bihar Combined Entrance Competitive Examination Lateral Entry,Pharmacy
+329,GITAM GAT - GITAM Admission Test,Pharmacy
+330,IUET - Integral University Entrance Test,Pharmacy
+331,Pharmacy Colleges in Pune,Pharmacy
+332,GPAT 2024 Admit Card,Pharmacy
+333,GATE Exam,Pharmacy
+334,Top Engineering Colleges in India,Pharmacy
+335,JEE Main Rank Predictor,Pharmacy
+336,JEE Main Cutoff,Pharmacy
+337,CMAT Exam,Pharmacy
+338,MBA College Admissions,Pharmacy
+339,SNAP College Predictor,Pharmacy
+340,AP ICET Counselling 2024,Pharmacy
+341,NEET PG,Pharmacy
+342,Top Medical Colleges in India accepting NEET Score,Pharmacy
+343,NEET PG College Predictor,Pharmacy
+344,NEET Asnwer Key 2024,Pharmacy
+345,AILET 2024,Pharmacy
+346,Top Law Colleges in India,Pharmacy
+347,MHCET Law ( 5 Year L.L.B) College Predictor,Pharmacy
+348,QnA - Get answers to your doubts,Pharmacy
+349,UCEED Exam,Pharmacy
+350,UCEED College Predictor,Pharmacy
+351,Top NIFT Colleges in India,Pharmacy
+352,NIFT Fees Structure,Pharmacy
+353,JMI Mass Communication Entrance Exam 2024,Pharmacy
+354,Media & Journalism colleges in Delhi,Pharmacy
+355,Free Sample Papers,Pharmacy
+356,CA Foundation,Pharmacy
+357,Difference between CA and CMA,Pharmacy
+358,Master of Commerce (M.Com),Pharmacy
+359,Top Government Commerce Colleges in India,Pharmacy
+360,AIMA UGAT,Pharmacy
+361,IT Colleges in Tamil Nadu,Pharmacy
+362,Free Ebooks,Pharmacy
+363,BCA,Pharmacy
+364,Mah BHMCT CET,Pharmacy
+365,Top Hotel Management Colleges in Hyderabad,Pharmacy
+366,Top Diploma Colleges in Maharashtra,Pharmacy
+367,UPSC IAS 2024,Pharmacy
+368,Free Competition E-books,Pharmacy
+369,UPSC IAS Application Form 2024,Pharmacy
+370,SSC CHSL 2024,Pharmacy
+371,CBSE Class 12th,Pharmacy
+372,Top Schools in Delhi,Pharmacy
+373,NCERT Solutions,Pharmacy
+374,LSAT,Pharmacy
+375,Top University in Canada,Pharmacy
+376,Study in UK,Pharmacy
+377,Student Visa UK,Pharmacy
+378,CUET PG 2024,Pharmacy
+379,Top Universities in India 2024,Pharmacy
+380,IGNOU Date Sheet 2024,Pharmacy
+381,CUET College Predictor 2024,Pharmacy
+382,Knockout JEE Main 2024,Pharmacy
+383,Knockout NEET 2024,Pharmacy
+384,NEET One Month Course,Pharmacy
+385,IIT JEE Foundation Course,Pharmacy
+386,Engineering and Architecture Certification Courses,Pharmacy
+387,Cyber Security Certification Courses,Pharmacy
+388,PG Degree Courses,Pharmacy
+389,Udemy Courses,Pharmacy
+0,MET - Manipal Entrance Test,Engineering
+1,JEE Advanced - Joint Entrance Exam Advanced,Engineering
+2,VITEEE - VIT Engineering Entrance Exam,Engineering
+3,"COMEDK UGET - Consortium of Medical, Engineering and Dental Colleges of Karnataka Under Graduate Entrance Test",Engineering
+4,JET - Jain Entrance Test,Engineering
+5,AEEE - Amrita Entrance Examination - Engineering,Engineering
+6,KRLMPCA CET - Karnataka Religious and Linguistic Minority Professional Colleges Association Common Entrance Test,Engineering
+7,TS ECET - Telangana State Engineering Common Entrance Test,Engineering
+8,TS PGECET - Telangana State Post Graduate Engineering Common Entrance Test,Engineering
+9,JEE Main - Joint Entrance Examination (Main),Engineering
+10,HITSEEE - Hindustan Institute of Technology and Science Engineering Entrance Examination,Engineering
+11,IIITH PGEE - International Institute of Information Technology Hyderabad Postgraduate Entrance Examination,Engineering
+12,Assam CEE - Assam Combined Entrance Examination,Engineering
+13,JKCET - Jammu and Kashmir Common Entrance Test,Engineering
+14,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Engineering
+15,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Engineering
+16,SRMHCAT - SRM Haryana Common Aptitude Test,Engineering
+17,HCL TechBee - HCL TechBee,Engineering
+18,MET M.Tech - Manipal Entrance Test M.Tech,Engineering
+19,HPCET - Himachal Pradesh Common Entrance Test,Engineering
+20,MET - Manipal Entrance Test,Engineering
+21,JEE Advanced - Joint Entrance Exam Advanced,Engineering
+22,VITEEE - VIT Engineering Entrance Exam,Engineering
+23,"COMEDK UGET - Consortium of Medical, Engineering and Dental Colleges of Karnataka Under Graduate Entrance Test",Engineering
+24,JET - Jain Entrance Test,Engineering
+25,AEEE - Amrita Entrance Examination - Engineering,Engineering
+26,KRLMPCA CET - Karnataka Religious and Linguistic Minority Professional Colleges Association Common Entrance Test,Engineering
+27,TS ECET - Telangana State Engineering Common Entrance Test,Engineering
+28,TS PGECET - Telangana State Post Graduate Engineering Common Entrance Test,Engineering
+29,JEE Main - Joint Entrance Examination (Main),Engineering
+30,HITSEEE - Hindustan Institute of Technology and Science Engineering Entrance Examination,Engineering
+31,IIITH PGEE - International Institute of Information Technology Hyderabad Postgraduate Entrance Examination,Engineering
+32,Assam CEE - Assam Combined Entrance Examination,Engineering
+33,JKCET - Jammu and Kashmir Common Entrance Test,Engineering
+34,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Engineering
+35,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Engineering
+36,SRMHCAT - SRM Haryana Common Aptitude Test,Engineering
+37,HCL TechBee - HCL TechBee,Engineering
+38,MET M.Tech - Manipal Entrance Test M.Tech,Engineering
+39,HPCET - Himachal Pradesh Common Entrance Test,Engineering
+40,MET - Manipal Entrance Test,Engineering
+41,JEE Advanced - Joint Entrance Exam Advanced,Engineering
+42,VITEEE - VIT Engineering Entrance Exam,Engineering
+43,"COMEDK UGET - Consortium of Medical, Engineering and Dental Colleges of Karnataka Under Graduate Entrance Test",Engineering
+44,JET - Jain Entrance Test,Engineering
+45,AEEE - Amrita Entrance Examination - Engineering,Engineering
+46,KRLMPCA CET - Karnataka Religious and Linguistic Minority Professional Colleges Association Common Entrance Test,Engineering
+47,TS ECET - Telangana State Engineering Common Entrance Test,Engineering
+48,TS PGECET - Telangana State Post Graduate Engineering Common Entrance Test,Engineering
+49,JEE Main - Joint Entrance Examination (Main),Engineering
+50,HITSEEE - Hindustan Institute of Technology and Science Engineering Entrance Examination,Engineering
+51,IIITH PGEE - International Institute of Information Technology Hyderabad Postgraduate Entrance Examination,Engineering
+52,Assam CEE - Assam Combined Entrance Examination,Engineering
+53,JKCET - Jammu and Kashmir Common Entrance Test,Engineering
+54,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Engineering
+55,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Engineering
+56,SRMHCAT - SRM Haryana Common Aptitude Test,Engineering
+57,HCL TechBee - HCL TechBee,Engineering
+58,MET M.Tech - Manipal Entrance Test M.Tech,Engineering
+59,HPCET - Himachal Pradesh Common Entrance Test,Engineering
+60,MET - Manipal Entrance Test,Engineering
+61,JEE Advanced - Joint Entrance Exam Advanced,Engineering
+62,VITEEE - VIT Engineering Entrance Exam,Engineering
+63,"COMEDK UGET - Consortium of Medical, Engineering and Dental Colleges of Karnataka Under Graduate Entrance Test",Engineering
+64,JET - Jain Entrance Test,Engineering
+65,AEEE - Amrita Entrance Examination - Engineering,Engineering
+66,KRLMPCA CET - Karnataka Religious and Linguistic Minority Professional Colleges Association Common Entrance Test,Engineering
+67,TS ECET - Telangana State Engineering Common Entrance Test,Engineering
+68,TS PGECET - Telangana State Post Graduate Engineering Common Entrance Test,Engineering
+69,JEE Main - Joint Entrance Examination (Main),Engineering
+70,HITSEEE - Hindustan Institute of Technology and Science Engineering Entrance Examination,Engineering
+71,IIITH PGEE - International Institute of Information Technology Hyderabad Postgraduate Entrance Examination,Engineering
+72,Assam CEE - Assam Combined Entrance Examination,Engineering
+73,JKCET - Jammu and Kashmir Common Entrance Test,Engineering
+74,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Engineering
+75,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Engineering
+76,SRMHCAT - SRM Haryana Common Aptitude Test,Engineering
+77,HCL TechBee - HCL TechBee,Engineering
+78,MET M.Tech - Manipal Entrance Test M.Tech,Engineering
+79,HPCET - Himachal Pradesh Common Entrance Test,Engineering
+80,MET - Manipal Entrance Test,Engineering
+81,JEE Advanced - Joint Entrance Exam Advanced,Engineering
+82,VITEEE - VIT Engineering Entrance Exam,Engineering
+83,"COMEDK UGET - Consortium of Medical, Engineering and Dental Colleges of Karnataka Under Graduate Entrance Test",Engineering
+84,JET - Jain Entrance Test,Engineering
+85,AEEE - Amrita Entrance Examination - Engineering,Engineering
+86,KRLMPCA CET - Karnataka Religious and Linguistic Minority Professional Colleges Association Common Entrance Test,Engineering
+87,TS ECET - Telangana State Engineering Common Entrance Test,Engineering
+88,TS PGECET - Telangana State Post Graduate Engineering Common Entrance Test,Engineering
+89,JEE Main - Joint Entrance Examination (Main),Engineering
+90,HITSEEE - Hindustan Institute of Technology and Science Engineering Entrance Examination,Engineering
+91,IIITH PGEE - International Institute of Information Technology Hyderabad Postgraduate Entrance Examination,Engineering
+92,Assam CEE - Assam Combined Entrance Examination,Engineering
+93,JKCET - Jammu and Kashmir Common Entrance Test,Engineering
+94,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Engineering
+95,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Engineering
+96,SRMHCAT - SRM Haryana Common Aptitude Test,Engineering
+97,HCL TechBee - HCL TechBee,Engineering
+98,MET M.Tech - Manipal Entrance Test M.Tech,Engineering
+99,HPCET - Himachal Pradesh Common Entrance Test,Engineering
+0,JET Exam - Joint Entrance Test,"Media,Mass Communication and Journalism"
+1,DCJ Mumbai Entrance Exam - Department of Communication and Journalism University of Mumbai Entrance Exam,"Media,Mass Communication and Journalism"
+2,MICAT - MICA Admission Test,"Media,Mass Communication and Journalism"
+3,IIMC Entrance Exam - Indian Institute of Mass Communication Entrance Examination,"Media,Mass Communication and Journalism"
+4,ACJ Entrance Exam - Asian College of Journalism Entrance Examination,"Media,Mass Communication and Journalism"
+5,GMCET - Global Media Common Entrance Test,"Media,Mass Communication and Journalism"
+6,St. Xavier's College Entrance Test,"Media,Mass Communication and Journalism"
+7,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,"Media,Mass Communication and Journalism"
+8,MET - Manipal Entrance Test,"Media,Mass Communication and Journalism"
+9,JET Exam - Joint Entrance Test,"Media,Mass Communication and Journalism"
+10,DCJ Mumbai Entrance Exam - Department of Communication and Journalism University of Mumbai Entrance Exam,"Media,Mass Communication and Journalism"
+11,MICAT - MICA Admission Test,"Media,Mass Communication and Journalism"
+12,IIMC Entrance Exam - Indian Institute of Mass Communication Entrance Examination,"Media,Mass Communication and Journalism"
+13,ACJ Entrance Exam - Asian College of Journalism Entrance Examination,"Media,Mass Communication and Journalism"
+14,GMCET - Global Media Common Entrance Test,"Media,Mass Communication and Journalism"
+15,St. Xavier's College Entrance Test,"Media,Mass Communication and Journalism"
+16,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,"Media,Mass Communication and Journalism"
+17,MET - Manipal Entrance Test,"Media,Mass Communication and Journalism"
+18,JET Exam - Joint Entrance Test,"Media,Mass Communication and Journalism"
+19,DCJ Mumbai Entrance Exam - Department of Communication and Journalism University of Mumbai Entrance Exam,"Media,Mass Communication and Journalism"
+20,MICAT - MICA Admission Test,"Media,Mass Communication and Journalism"
+21,IIMC Entrance Exam - Indian Institute of Mass Communication Entrance Examination,"Media,Mass Communication and Journalism"
+22,ACJ Entrance Exam - Asian College of Journalism Entrance Examination,"Media,Mass Communication and Journalism"
+23,GMCET - Global Media Common Entrance Test,"Media,Mass Communication and Journalism"
+24,St. Xavier's College Entrance Test,"Media,Mass Communication and Journalism"
+25,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,"Media,Mass Communication and Journalism"
+26,MET - Manipal Entrance Test,"Media,Mass Communication and Journalism"
+27,JET Exam - Joint Entrance Test,"Media,Mass Communication and Journalism"
+28,DCJ Mumbai Entrance Exam - Department of Communication and Journalism University of Mumbai Entrance Exam,"Media,Mass Communication and Journalism"
+29,MICAT - MICA Admission Test,"Media,Mass Communication and Journalism"
+30,IIMC Entrance Exam - Indian Institute of Mass Communication Entrance Examination,"Media,Mass Communication and Journalism"
+31,ACJ Entrance Exam - Asian College of Journalism Entrance Examination,"Media,Mass Communication and Journalism"
+32,GMCET - Global Media Common Entrance Test,"Media,Mass Communication and Journalism"
+33,St. Xavier's College Entrance Test,"Media,Mass Communication and Journalism"
+34,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,"Media,Mass Communication and Journalism"
+35,MET - Manipal Entrance Test,"Media,Mass Communication and Journalism"
+36,JET Exam - Joint Entrance Test,"Media,Mass Communication and Journalism"
+37,DCJ Mumbai Entrance Exam - Department of Communication and Journalism University of Mumbai Entrance Exam,"Media,Mass Communication and Journalism"
+38,MICAT - MICA Admission Test,"Media,Mass Communication and Journalism"
+39,IIMC Entrance Exam - Indian Institute of Mass Communication Entrance Examination,"Media,Mass Communication and Journalism"
+40,ACJ Entrance Exam - Asian College of Journalism Entrance Examination,"Media,Mass Communication and Journalism"
+41,GMCET - Global Media Common Entrance Test,"Media,Mass Communication and Journalism"
+42,St. Xavier's College Entrance Test,"Media,Mass Communication and Journalism"
+43,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,"Media,Mass Communication and Journalism"
+44,MET - Manipal Entrance Test,"Media,Mass Communication and Journalism"
+0,CMAT - Common Management Admission Test,Management and Business Administration
+1,CAT - Common Admission Test,Management and Business Administration
+2,IBSAT - IBS Aptitude Test,Management and Business Administration
+3,MAT - Management Aptitude Test,Management and Business Administration
+4,NMAT - NMAT by GMAC,Management and Business Administration
+5,SNAP - Symbiosis National Aptitude Test,Management and Business Administration
+6,SPJAT - S P Jain Aptitude Test,Management and Business Administration
+7,SRMJEEM - SRM Joint Entrance Exam Management,Management and Business Administration
+8,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Management and Business Administration
+9,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Management and Business Administration
+10,MUCMET - Mumbai University Common Management Entrance Test,Management and Business Administration
+11,SRMHCAT - SRM Haryana Common Aptitude Test,Management and Business Administration
+12,HPU MAT - HP University Management Aptitude Test,Management and Business Administration
+13,HPCET - Himachal Pradesh Common Entrance Test,Management and Business Administration
+14,NPAT - NMIMS Programs After Twelfth,Management and Business Administration
+15,SET - Symbiosis Entrance Test,Management and Business Administration
+16,PESSAT - PES Scholastic Aptitude Test,Management and Business Administration
+17,AJEE - AISECT Joint Entrance Exam,Management and Business Administration
+18,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Management and Business Administration
+19,AMET Entrance Exam - Academy of Maritime Education and Training Entrance Test,Management and Business Administration
+20,CMAT - Common Management Admission Test,Management and Business Administration
+21,CAT - Common Admission Test,Management and Business Administration
+22,IBSAT - IBS Aptitude Test,Management and Business Administration
+23,MAT - Management Aptitude Test,Management and Business Administration
+24,NMAT - NMAT by GMAC,Management and Business Administration
+25,SNAP - Symbiosis National Aptitude Test,Management and Business Administration
+26,SPJAT - S P Jain Aptitude Test,Management and Business Administration
+27,SRMJEEM - SRM Joint Entrance Exam Management,Management and Business Administration
+28,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Management and Business Administration
+29,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Management and Business Administration
+30,MUCMET - Mumbai University Common Management Entrance Test,Management and Business Administration
+31,SRMHCAT - SRM Haryana Common Aptitude Test,Management and Business Administration
+32,HPU MAT - HP University Management Aptitude Test,Management and Business Administration
+33,HPCET - Himachal Pradesh Common Entrance Test,Management and Business Administration
+34,NPAT - NMIMS Programs After Twelfth,Management and Business Administration
+35,SET - Symbiosis Entrance Test,Management and Business Administration
+36,PESSAT - PES Scholastic Aptitude Test,Management and Business Administration
+37,AJEE - AISECT Joint Entrance Exam,Management and Business Administration
+38,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Management and Business Administration
+39,AMET Entrance Exam - Academy of Maritime Education and Training Entrance Test,Management and Business Administration
+40,CMAT - Common Management Admission Test,Management and Business Administration
+41,CAT - Common Admission Test,Management and Business Administration
+42,IBSAT - IBS Aptitude Test,Management and Business Administration
+43,MAT - Management Aptitude Test,Management and Business Administration
+44,NMAT - NMAT by GMAC,Management and Business Administration
+45,SNAP - Symbiosis National Aptitude Test,Management and Business Administration
+46,SPJAT - S P Jain Aptitude Test,Management and Business Administration
+47,SRMJEEM - SRM Joint Entrance Exam Management,Management and Business Administration
+48,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Management and Business Administration
+49,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Management and Business Administration
+50,MUCMET - Mumbai University Common Management Entrance Test,Management and Business Administration
+51,SRMHCAT - SRM Haryana Common Aptitude Test,Management and Business Administration
+52,HPU MAT - HP University Management Aptitude Test,Management and Business Administration
+53,HPCET - Himachal Pradesh Common Entrance Test,Management and Business Administration
+54,NPAT - NMIMS Programs After Twelfth,Management and Business Administration
+55,SET - Symbiosis Entrance Test,Management and Business Administration
+56,PESSAT - PES Scholastic Aptitude Test,Management and Business Administration
+57,AJEE - AISECT Joint Entrance Exam,Management and Business Administration
+58,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Management and Business Administration
+59,AMET Entrance Exam - Academy of Maritime Education and Training Entrance Test,Management and Business Administration
+60,CMAT - Common Management Admission Test,Management and Business Administration
+61,CAT - Common Admission Test,Management and Business Administration
+62,IBSAT - IBS Aptitude Test,Management and Business Administration
+63,MAT - Management Aptitude Test,Management and Business Administration
+64,NMAT - NMAT by GMAC,Management and Business Administration
+65,SNAP - Symbiosis National Aptitude Test,Management and Business Administration
+66,SPJAT - S P Jain Aptitude Test,Management and Business Administration
+67,SRMJEEM - SRM Joint Entrance Exam Management,Management and Business Administration
+68,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Management and Business Administration
+69,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Management and Business Administration
+70,MUCMET - Mumbai University Common Management Entrance Test,Management and Business Administration
+71,SRMHCAT - SRM Haryana Common Aptitude Test,Management and Business Administration
+72,HPU MAT - HP University Management Aptitude Test,Management and Business Administration
+73,HPCET - Himachal Pradesh Common Entrance Test,Management and Business Administration
+74,NPAT - NMIMS Programs After Twelfth,Management and Business Administration
+75,SET - Symbiosis Entrance Test,Management and Business Administration
+76,PESSAT - PES Scholastic Aptitude Test,Management and Business Administration
+77,AJEE - AISECT Joint Entrance Exam,Management and Business Administration
+78,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Management and Business Administration
+79,AMET Entrance Exam - Academy of Maritime Education and Training Entrance Test,Management and Business Administration
+80,CMAT - Common Management Admission Test,Management and Business Administration
+81,CAT - Common Admission Test,Management and Business Administration
+82,IBSAT - IBS Aptitude Test,Management and Business Administration
+83,MAT - Management Aptitude Test,Management and Business Administration
+84,NMAT - NMAT by GMAC,Management and Business Administration
+85,SNAP - Symbiosis National Aptitude Test,Management and Business Administration
+86,SPJAT - S P Jain Aptitude Test,Management and Business Administration
+87,SRMJEEM - SRM Joint Entrance Exam Management,Management and Business Administration
+88,BVP CET - Bharati Vidyapeeth Deemed University Common Entrance Test,Management and Business Administration
+89,Chandigarh University (CUCET) - Chandigarh University Common Entrance Test,Management and Business Administration
+90,MUCMET - Mumbai University Common Management Entrance Test,Management and Business Administration
+91,SRMHCAT - SRM Haryana Common Aptitude Test,Management and Business Administration
+92,HPU MAT - HP University Management Aptitude Test,Management and Business Administration
+93,HPCET - Himachal Pradesh Common Entrance Test,Management and Business Administration
+94,NPAT - NMIMS Programs After Twelfth,Management and Business Administration
+95,SET - Symbiosis Entrance Test,Management and Business Administration
+96,PESSAT - PES Scholastic Aptitude Test,Management and Business Administration
+97,AJEE - AISECT Joint Entrance Exam,Management and Business Administration
+98,KIITEE - Kalinga Institute of Industrial Technology Entrance Examination,Management and Business Administration
+99,AMET Entrance Exam - Academy of Maritime Education and Training Entrance Test,Management and Business Administration
+0,AIEED - All India Entrance Examination for Design,Animation and Design
+1,NIFT Entrance Exam - National Institute of Fashion Technology Entrance Examination,Animation and Design
+2,UPESDAT - UPES Design Aptitude Test,Animation and Design
+3,SMEAT - Srishti Manipal Entrance and Aptitude Test,Animation and Design
+4,CEED - Common Entrance Examination for Design,Animation and Design
+5,Pearl Academy Entrance Exam,Animation and Design
+6,NID DAT - NID Design Aptitude Test,Animation and Design
+7,FDDI AIST - Footwear Design & Development Institute All India Selection Test,Animation and Design
+8,SOFT CET - School of Fashion Technology Common Entrance Test,Animation and Design
+9,PU DAT - Parul University Design Aptitude Test,Animation and Design
+10,WUDAT - World University of Design Aptitude Test,Animation and Design
+11,IFTK Entrance Exam - IFTK Entrance Exam,Animation and Design
+12,SEED - Symbiosis Entrance Exam for Design,Animation and Design
+13,NPAT - NMIMS Programs After Twelfth,Animation and Design
+14,SET - Symbiosis Entrance Test,Animation and Design
+15,PESSAT - PES Scholastic Aptitude Test,Animation and Design
+16,ADAT - ADYPDC Design Aptitude Test,Animation and Design
+17,IICD Entrance Test - Indian Institute of Crafts and Design Entrance Test,Animation and Design
+18,UCEED - Undergraduate Common Entrance Examination for Design,Animation and Design
+19,IMS DIA DEE - IMS Design & Innovation Academy Design Entrance Exam,Animation and Design
+20,AIEED - All India Entrance Examination for Design,Animation and Design
+21,NIFT Entrance Exam - National Institute of Fashion Technology Entrance Examination,Animation and Design
+22,UPESDAT - UPES Design Aptitude Test,Animation and Design
+23,SMEAT - Srishti Manipal Entrance and Aptitude Test,Animation and Design
+24,CEED - Common Entrance Examination for Design,Animation and Design
+25,Pearl Academy Entrance Exam,Animation and Design
+26,NID DAT - NID Design Aptitude Test,Animation and Design
+27,FDDI AIST - Footwear Design & Development Institute All India Selection Test,Animation and Design
+28,SOFT CET - School of Fashion Technology Common Entrance Test,Animation and Design
+29,PU DAT - Parul University Design Aptitude Test,Animation and Design
+30,WUDAT - World University of Design Aptitude Test,Animation and Design
+31,IFTK Entrance Exam - IFTK Entrance Exam,Animation and Design
+32,SEED - Symbiosis Entrance Exam for Design,Animation and Design
+33,NPAT - NMIMS Programs After Twelfth,Animation and Design
+34,SET - Symbiosis Entrance Test,Animation and Design
+35,PESSAT - PES Scholastic Aptitude Test,Animation and Design
+36,ADAT - ADYPDC Design Aptitude Test,Animation and Design
+37,IICD Entrance Test - Indian Institute of Crafts and Design Entrance Test,Animation and Design
+38,UCEED - Undergraduate Common Entrance Examination for Design,Animation and Design
+39,IMS DIA DEE - IMS Design & Innovation Academy Design Entrance Exam,Animation and Design
+40,AIEED - All India Entrance Examination for Design,Animation and Design
+41,NIFT Entrance Exam - National Institute of Fashion Technology Entrance Examination,Animation and Design
+42,UPESDAT - UPES Design Aptitude Test,Animation and Design
+43,SMEAT - Srishti Manipal Entrance and Aptitude Test,Animation and Design
+44,CEED - Common Entrance Examination for Design,Animation and Design
+45,Pearl Academy Entrance Exam,Animation and Design
+46,NID DAT - NID Design Aptitude Test,Animation and Design
+47,FDDI AIST - Footwear Design & Development Institute All India Selection Test,Animation and Design
+48,SOFT CET - School of Fashion Technology Common Entrance Test,Animation and Design
+49,PU DAT - Parul University Design Aptitude Test,Animation and Design
+50,WUDAT - World University of Design Aptitude Test,Animation and Design
+51,IFTK Entrance Exam - IFTK Entrance Exam,Animation and Design
+52,SEED - Symbiosis Entrance Exam for Design,Animation and Design
+53,NPAT - NMIMS Programs After Twelfth,Animation and Design
+54,SET - Symbiosis Entrance Test,Animation and Design
+55,PESSAT - PES Scholastic Aptitude Test,Animation and Design
+56,ADAT - ADYPDC Design Aptitude Test,Animation and Design
+57,IICD Entrance Test - Indian Institute of Crafts and Design Entrance Test,Animation and Design
+58,UCEED - Undergraduate Common Entrance Examination for Design,Animation and Design
+59,IMS DIA DEE - IMS Design & Innovation Academy Design Entrance Exam,Animation and Design
+60,AIEED - All India Entrance Examination for Design,Animation and Design
+61,NIFT Entrance Exam - National Institute of Fashion Technology Entrance Examination,Animation and Design
+62,UPESDAT - UPES Design Aptitude Test,Animation and Design
+63,SMEAT - Srishti Manipal Entrance and Aptitude Test,Animation and Design
+64,CEED - Common Entrance Examination for Design,Animation and Design
+65,Pearl Academy Entrance Exam,Animation and Design
+66,NID DAT - NID Design Aptitude Test,Animation and Design
+67,FDDI AIST - Footwear Design & Development Institute All India Selection Test,Animation and Design
+68,SOFT CET - School of Fashion Technology Common Entrance Test,Animation and Design
+69,PU DAT - Parul University Design Aptitude Test,Animation and Design
+70,WUDAT - World University of Design Aptitude Test,Animation and Design
+71,IFTK Entrance Exam - IFTK Entrance Exam,Animation and Design
+72,SEED - Symbiosis Entrance Exam for Design,Animation and Design
+73,NPAT - NMIMS Programs After Twelfth,Animation and Design
+74,SET - Symbiosis Entrance Test,Animation and Design
+75,PESSAT - PES Scholastic Aptitude Test,Animation and Design
+76,ADAT - ADYPDC Design Aptitude Test,Animation and Design
+77,IICD Entrance Test - Indian Institute of Crafts and Design Entrance Test,Animation and Design
+78,UCEED - Undergraduate Common Entrance Examination for Design,Animation and Design
+79,IMS DIA DEE - IMS Design & Innovation Academy Design Entrance Exam,Animation and Design
+80,AIEED - All India Entrance Examination for Design,Animation and Design
+81,NIFT Entrance Exam - National Institute of Fashion Technology Entrance Examination,Animation and Design
+82,UPESDAT - UPES Design Aptitude Test,Animation and Design
+83,SMEAT - Srishti Manipal Entrance and Aptitude Test,Animation and Design
+84,CEED - Common Entrance Examination for Design,Animation and Design
+85,Pearl Academy Entrance Exam,Animation and Design
+86,NID DAT - NID Design Aptitude Test,Animation and Design
+87,FDDI AIST - Footwear Design & Development Institute All India Selection Test,Animation and Design
+88,SOFT CET - School of Fashion Technology Common Entrance Test,Animation and Design
+89,PU DAT - Parul University Design Aptitude Test,Animation and Design
+90,WUDAT - World University of Design Aptitude Test,Animation and Design
+91,IFTK Entrance Exam - IFTK Entrance Exam,Animation and Design
+92,SEED - Symbiosis Entrance Exam for Design,Animation and Design
+93,NPAT - NMIMS Programs After Twelfth,Animation and Design
+94,SET - Symbiosis Entrance Test,Animation and Design
+95,PESSAT - PES Scholastic Aptitude Test,Animation and Design
+96,ADAT - ADYPDC Design Aptitude Test,Animation and Design
+97,IICD Entrance Test - Indian Institute of Crafts and Design Entrance Test,Animation and Design
+98,UCEED - Undergraduate Common Entrance Examination for Design,Animation and Design
+99,IMS DIA DEE - IMS Design & Innovation Academy Design Entrance Exam,Animation and Design
+0,CA Intermediate,Finance and Accounts
+1,CA Foundation,Finance and Accounts
+2,CA Final,Finance and Accounts
+3,CS Executive,Finance and Accounts
+4,CS Professional,Finance and Accounts
+5,CFA Exam,Finance and Accounts
+6,CSEET,Finance and Accounts
+7,ACET,Finance and Accounts
